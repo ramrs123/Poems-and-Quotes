@@ -13,3 +13,10 @@ Whenever I see the moon, it keeps saying,
 "Re idiot, em chestunnav?"
 Maybe it's because I keep looking at you in the moon,
 Even when I know you're nowhere near me.
+
+
+
+Every day, I travel 15 km to work,
+Leaving my soul where we last met,
+Still standing there,
+Watching you smile.
