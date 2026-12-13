@@ -8,3 +8,8 @@ In the end, I know you'll leave someday,
 Yet I keep nurturing what won't stay.
 I can neither water it to make it bloom,
 Nor cut it down to escape its doom. 
+
+Whenever I see the moon, it keeps saying,
+"Re idiot, em chestunnav?"
+Maybe it's because I keep looking at you in the moon,
+Even when I know you're nowhere near me.
